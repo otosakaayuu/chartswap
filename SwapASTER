@@ -110,4 +110,5 @@ def run_sql_to_plotly_workflow():
 
 # Jalankan fungsi utama
 if __name__ == "__main__":
+
     run_sql_to_plotly_workflow()
